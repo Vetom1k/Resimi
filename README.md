@@ -13,7 +13,7 @@ Resimi is a crypto-native SMM panel and wholesale API provider for resellers, ag
 - **Crypto-native payments.** Top up with 300+ cryptocurrencies through NOWPayments, including Bitcoin (BTC), Tether (USDT), Ethereum (ETH) and Litecoin (LTC). No card or bank step.
 - **No KYC.** Sign up with a username, email and password. No ID upload to deposit.
 - **Low $2 minimum deposit.** Start small; your balance never expires. (Some coins carry higher network minimums at checkout.)
-- **Curated catalog.** 2,147 active services at the time of writing (October 2026) instead of thousands of unvetted rows. Every price is public at [resimismm.com/services](https://resimismm.com/services), no signup needed.
+- **Curated catalog.** about 2,500 active services (December 2026) instead of thousands of unvetted rows. Every price is public at [resimismm.com/services](https://resimismm.com/services), no signup needed.
 - **Standard SMM panel API v2.** Same `key` + `action` format used across the industry, so existing integrations port over with little change. Full reference: [resimismm.com/api-docs](https://resimismm.com/api-docs).
 
 ## Installation
